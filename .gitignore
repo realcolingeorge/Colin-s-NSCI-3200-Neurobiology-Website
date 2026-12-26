@@ -1,0 +1,4 @@
+# Course handouts and installers stay on this computer (some are over GitHub's 100 MB limit)
+Class_Material/
+# Mac clutter
+.DS_Store
